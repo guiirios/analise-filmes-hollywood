@@ -1,0 +1,32 @@
+MEU METODO DE ANALISE DE DADOS
+==============================
+
+1. Objetivo
+   - Definir a pergunta principal (e subperguntas) que a analise precisa responder.
+
+2. Procurar a base
+   - Encontrar e baixar uma base de dados confiavel que ajude a responder a pergunta.
+
+3. Entender a base (análise exploratoria)
+   - Ver quantas linhas e colunas existem.
+   - Entender o significado de cada coluna (criar Dicionario de Dados).
+   - Escolher quais colunas realmente importam.
+   - Data da base.
+   - Verificar se há nulos e duplicados. 
+
+4. Limpar a base e transformar a base - Exemplos:
+   Colunas inúteis: tirar o que não ajuda na sua pergunta.
+   Duplicados: remover linhas repetidas.
+   Vazios (nulos): decidir se apaga a linha ou preenche (ex.: sem data ou sem bilheteria → apaga).
+   Valores falsos/impossíveis: tirar erros óbvios (ex.: filme com orçamento 0, idade -5).
+   Formatos errados: transformar data em data de verdade, número em número e limpar textos bagunçados (tipo separar o gênero principal).
+
+5. Criação (novas metricas, se necessario)
+   - Criar colunas novas para ajudar na analise (ex.: Lucro, ROI %, Decada, Faixa de Orcamento).
+
+6. Analise
+   - Cruzar os dados, comparar grupos e encontrar as respostas e insights principais.
+
+7. Apresentacao
+   - Montar graficos claros / dashboard interativo e contar a historia (GitHub e LinkedIn).
+
