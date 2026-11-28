@@ -28,7 +28,7 @@ Analise Filmes/
 - [x] Definição do problema e das perguntas de negócio
 - [x] Coleta da base de dados (TMDB — 4.803 filmes)
 - [x] Mapeamento das colunas e Dicionário de Dados
-- [ ] Limpeza e tratamento dos dados (Python / Pandas)
+- [x] Limpeza e tratamento dos dados (Python / Pandas)
 - [ ] Análise exploratória e geração de insights
 - [ ] Construção e publicação do dashboard interativo (Streamlit + Plotly)
 
