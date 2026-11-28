@@ -1,0 +1,22 @@
+MEU METODO DE ANALISE DE DADOS
+==============================
+
+1. Entender a base
+   - Qual e o assunto e de onde vieram os dados?
+   - Qual pergunta principal quero responder?
+
+2. Identificar linhas e colunas
+   - Quantas linhas e colunas existem?
+   - O que cada coluna significa? (Criar Dicionario de Dados)
+   - Quais colunas ajudam na pergunta e quais posso descartar?
+
+3. Tratamento / Limpeza
+   - Verificar valores vazios (nulos) e duplicados
+   - Corrigir tipos de dados (datas, numeros, textos)
+   - Remover valores falsos/zerados (ex.: orcamento = 0)
+
+4. [Proximo passo — completar]
+
+5. [Proximo passo — completar]
+
+6. [Proximo passo — completar]
