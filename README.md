@@ -39,3 +39,6 @@ Analise Filmes/
 * Pandas
 * Plotly
 * Streamlit
+
+* Projeto desenvolvido como estudo prático de Análise de Dados, utilizando IA como apoio para estruturação, boas práticas e revisão de código.
+
